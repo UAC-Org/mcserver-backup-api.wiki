@@ -8,8 +8,8 @@
 
 ```python
 >>> from api import tokens
->>> token = tokens.generate_token()
->>> tokens.update_token(token)
+>>> token = tokens.generate_token()  # 生成 Token
+>>> tokens.update_token(token)  # 生效 Token
 >>> print(token)  # 输出 Token 到终端
 ```
 
